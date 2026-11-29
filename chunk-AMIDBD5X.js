@@ -1,0 +1,1 @@
+import{g as t}from"./chunk-P4XBMYEC.js";import{b as e}from"./chunk-G2EQTTI5.js";import{computed as c,inject as o}from"@angular/core";function f(i){let r=o(t),n=o(e);return c(()=>n.rbacEnabled()?(r.currentUser(),r.hasPermission(i)):!0)}export{f as a};

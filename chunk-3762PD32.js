@@ -1,0 +1,1 @@
+function i(e){let n="group"in e?e.group:void 0;return typeof n=="object"&&n!==null&&"id"in n&&typeof n.id=="number"&&"name"in n&&typeof n.name=="string"&&n.name.trim().length>0?{id:n.id,name:n.name}:null}export{i as a};
